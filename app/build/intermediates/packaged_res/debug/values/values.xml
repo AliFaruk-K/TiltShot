@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#0D0D0D</color>
+    <color name="debug_label">#8E8E93</color>
+    <color name="debug_value">#A78BFA</color>
+    <color name="hint_text">#555558</color>
+    <color name="ic_launcher_background">#8583F9</color>
+    <color name="on_primary">#1C1C1E</color>
+    <color name="primary">#E8E0FF</color>
+    <color name="surface">#1C1C1E</color>
+    <string name="app_name">TiltShot</string>
+    <style name="Theme.TiltShot" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/background</item>
+        <item name="android:navigationBarColor">@color/background</item>
+    </style>
+</resources>

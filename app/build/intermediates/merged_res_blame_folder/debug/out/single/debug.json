@@ -1,0 +1,70 @@
+[
+    {
+        "merged": "com.tiltshot.app-merged_res-35:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.tiltshot.app-main-37:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.tiltshot.app-merged_res-35:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.tiltshot.app-main-37:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.tiltshot.app-merged_res-35:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.tiltshot.app-main-37:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\AFKahraman\\.gradle\\daemon\\8.9\\com.tiltshot.app-merged_res-35:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\AFKahraman\\.gradle\\daemon\\8.9\\com.tiltshot.app-main-37:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "com.tiltshot.app-merged_res-35:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.tiltshot.app-main-37:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.tiltshot.app-merged_res-35:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.tiltshot.app-main-37:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.tiltshot.app-merged_res-35:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.tiltshot.app-main-37:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "C:\\Users\\AFKahraman\\.gradle\\daemon\\8.9\\com.tiltshot.app-merged_res-35:\\drawable_image_placeholder_bg.xml.flat",
+        "source": "C:\\Users\\AFKahraman\\.gradle\\daemon\\8.9\\com.tiltshot.app-main-37:\\drawable\\image_placeholder_bg.xml"
+    },
+    {
+        "merged": "com.tiltshot.app-merged_res-35:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.tiltshot.app-main-37:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "C:\\Users\\AFKahraman\\.gradle\\daemon\\8.9\\com.tiltshot.app-merged_res-35:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\AFKahraman\\.gradle\\daemon\\8.9\\com.tiltshot.app-main-37:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.tiltshot.app-merged_res-35:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.tiltshot.app-main-37:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.tiltshot.app-merged_res-35:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.tiltshot.app-main-37:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.tiltshot.app-merged_res-35:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.tiltshot.app-main-37:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.tiltshot.app-merged_res-35:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.tiltshot.app-main-37:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\AFKahraman\\.gradle\\daemon\\8.9\\com.tiltshot.app-merged_res-35:\\drawable_debug_panel_bg.xml.flat",
+        "source": "C:\\Users\\AFKahraman\\.gradle\\daemon\\8.9\\com.tiltshot.app-main-37:\\drawable\\debug_panel_bg.xml"
+    },
+    {
+        "merged": "com.tiltshot.app-merged_res-35:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.tiltshot.app-main-37:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.tiltshot.app-merged_res-35:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.tiltshot.app-main-37:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]
